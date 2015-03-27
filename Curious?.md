@@ -1,4 +1,4 @@
-Type.css didn't pop out of the blue.
+*Type.css* didn't pop out of the blue.
 
 
 ##  Alternatives  ##
