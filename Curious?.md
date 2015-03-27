@@ -16,9 +16,8 @@ Amazing resources. Each of them definitely worth reading.
   — a captivating introduction to typography for designers and writers. Absolutely great!
 
 * [Setting Type on the Web to a Baseline Grid](http://alistapart.com/article/settingtypeontheweb)  
-  by Wilson Miner  
-  and  
-  [CSS Baseline: The Good, The Bad And The Ugly](http://www.smashingmagazine.com/2012/12/17/css-baseline-the-good-the-bad-and-the-ugly/)  
+  by Wilson Miner,  
+  and [CSS Baseline: The Good, The Bad And The Ugly](http://www.smashingmagazine.com/2012/12/17/css-baseline-the-good-the-bad-and-the-ugly/)  
   by Espen Brunborg  
   — in-depth analyses of the baseline for web designers.
 
